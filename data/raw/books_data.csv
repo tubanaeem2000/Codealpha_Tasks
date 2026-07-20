@@ -1,0 +1,121 @@
+title,price_gbp,rating,in_stock,category,url
+City of Glass 0,11.25,3,True,Nonfiction,https://books.toscrape.com/catalogue/sample-0.html
+Frozen Light 1,14.35,4,True,Romance,https://books.toscrape.com/catalogue/sample-1.html
+Wild Horizons 2,35.27,1,True,Science,https://books.toscrape.com/catalogue/sample-2.html
+Whispers in the Dark 3,21.02,4,True,Fiction,https://books.toscrape.com/catalogue/sample-3.html
+Letters Home 4,44.91,3,True,Poetry,https://books.toscrape.com/catalogue/sample-4.html
+City of Glass 5,14.64,2,True,Business,https://books.toscrape.com/catalogue/sample-5.html
+The Paper Garden 6,50.36,4,True,History,https://books.toscrape.com/catalogue/sample-6.html
+A Quiet Mind 7,37.6,5,True,Poetry,https://books.toscrape.com/catalogue/sample-7.html
+The Glass Keeper 8,19.61,2,True,Travel,https://books.toscrape.com/catalogue/sample-8.html
+A Quiet Mind 9,52.77,5,True,Fantasy,https://books.toscrape.com/catalogue/sample-9.html
+Bright Futures 10,18.13,3,True,Nonfiction,https://books.toscrape.com/catalogue/sample-10.html
+Songs of the Sea 11,41.75,4,True,Fantasy,https://books.toscrape.com/catalogue/sample-11.html
+The Forgotten Path 12,23.5,5,True,Romance,https://books.toscrape.com/catalogue/sample-12.html
+Shadows of the Past 13,52.14,5,True,Fiction,https://books.toscrape.com/catalogue/sample-13.html
+Shadows of the Past 14,30.06,2,False,Business,https://books.toscrape.com/catalogue/sample-14.html
+Shadows of the Past 15,20.63,4,False,Fantasy,https://books.toscrape.com/catalogue/sample-15.html
+The Last Voyage 16,23.24,3,True,Travel,https://books.toscrape.com/catalogue/sample-16.html
+The Glass Keeper 17,31.42,4,True,Mystery,https://books.toscrape.com/catalogue/sample-17.html
+Saltwater Dreams 18,34.68,5,False,Mystery,https://books.toscrape.com/catalogue/sample-18.html
+Letters Home 19,49.6,4,True,History,https://books.toscrape.com/catalogue/sample-19.html
+Songs of the Sea 20,59.81,4,False,Fiction,https://books.toscrape.com/catalogue/sample-20.html
+City of Glass 21,44.09,4,True,Poetry,https://books.toscrape.com/catalogue/sample-21.html
+City of Glass 22,24.68,3,True,Travel,https://books.toscrape.com/catalogue/sample-22.html
+Saltwater Dreams 23,48.1,4,True,Travel,https://books.toscrape.com/catalogue/sample-23.html
+Saltwater Dreams 24,40.45,3,True,Science,https://books.toscrape.com/catalogue/sample-24.html
+Saltwater Dreams 25,55.92,4,True,Nonfiction,https://books.toscrape.com/catalogue/sample-25.html
+Bright Futures 26,53.94,5,True,Fiction,https://books.toscrape.com/catalogue/sample-26.html
+Wild Horizons 27,53.9,5,True,Fantasy,https://books.toscrape.com/catalogue/sample-27.html
+A Quiet Mind 28,58.9,4,True,Fantasy,https://books.toscrape.com/catalogue/sample-28.html
+Frozen Light 29,18.26,4,True,Romance,https://books.toscrape.com/catalogue/sample-29.html
+Frozen Light 30,47.76,4,True,History,https://books.toscrape.com/catalogue/sample-30.html
+Bright Futures 31,31.91,4,True,Romance,https://books.toscrape.com/catalogue/sample-31.html
+A Quiet Mind 32,26.9,4,True,Romance,https://books.toscrape.com/catalogue/sample-32.html
+The Silent Hour 33,13.55,4,True,Fiction,https://books.toscrape.com/catalogue/sample-33.html
+Shadows of the Past 34,13.54,3,True,Romance,https://books.toscrape.com/catalogue/sample-34.html
+Frozen Light 35,16.62,5,True,Fantasy,https://books.toscrape.com/catalogue/sample-35.html
+Wild Horizons 36,49.23,5,True,Nonfiction,https://books.toscrape.com/catalogue/sample-36.html
+Whispers in the Dark 37,27.71,4,False,Fiction,https://books.toscrape.com/catalogue/sample-37.html
+City of Glass 38,13.03,4,True,Nonfiction,https://books.toscrape.com/catalogue/sample-38.html
+Wild Horizons 39,19.58,4,True,Mystery,https://books.toscrape.com/catalogue/sample-39.html
+The Paper Garden 40,33.13,5,True,Science,https://books.toscrape.com/catalogue/sample-40.html
+City of Glass 41,12.53,5,True,Nonfiction,https://books.toscrape.com/catalogue/sample-41.html
+Wild Horizons 42,18.32,4,True,History,https://books.toscrape.com/catalogue/sample-42.html
+Echoes of Tomorrow 43,18.23,1,True,Fantasy,https://books.toscrape.com/catalogue/sample-43.html
+Midnight Tides 44,31.15,5,False,Science,https://books.toscrape.com/catalogue/sample-44.html
+The Long Road 45,17.74,3,False,Business,https://books.toscrape.com/catalogue/sample-45.html
+Frozen Light 46,13.05,3,True,Fantasy,https://books.toscrape.com/catalogue/sample-46.html
+Saltwater Dreams 47,55.97,4,True,Science,https://books.toscrape.com/catalogue/sample-47.html
+A Quiet Mind 48,52.57,2,True,Romance,https://books.toscrape.com/catalogue/sample-48.html
+The Forgotten Path 49,15.99,5,True,Business,https://books.toscrape.com/catalogue/sample-49.html
+Echoes of Tomorrow 50,40.97,4,True,Science,https://books.toscrape.com/catalogue/sample-50.html
+Shadows of the Past 51,56.74,3,True,Romance,https://books.toscrape.com/catalogue/sample-51.html
+The Paper Garden 52,29.79,4,True,Poetry,https://books.toscrape.com/catalogue/sample-52.html
+A Quiet Mind 53,10.47,4,True,Nonfiction,https://books.toscrape.com/catalogue/sample-53.html
+A Quiet Mind 54,36.88,4,True,Poetry,https://books.toscrape.com/catalogue/sample-54.html
+A Quiet Mind 55,53.96,3,True,Science,https://books.toscrape.com/catalogue/sample-55.html
+Midnight Tides 56,40.58,5,True,Fiction,https://books.toscrape.com/catalogue/sample-56.html
+Frozen Light 57,24.97,4,False,Mystery,https://books.toscrape.com/catalogue/sample-57.html
+The Paper Garden 58,15.77,2,True,Travel,https://books.toscrape.com/catalogue/sample-58.html
+Midnight Tides 59,40.24,4,True,Travel,https://books.toscrape.com/catalogue/sample-59.html
+Saltwater Dreams 60,34.43,5,True,Nonfiction,https://books.toscrape.com/catalogue/sample-60.html
+Whispers in the Dark 61,51.47,1,True,Mystery,https://books.toscrape.com/catalogue/sample-61.html
+The Paper Garden 62,18.08,4,True,Science,https://books.toscrape.com/catalogue/sample-62.html
+The Silent Hour 63,15.59,5,True,Mystery,https://books.toscrape.com/catalogue/sample-63.html
+Frozen Light 64,11.8,3,True,History,https://books.toscrape.com/catalogue/sample-64.html
+The Last Voyage 65,12.09,3,False,Fiction,https://books.toscrape.com/catalogue/sample-65.html
+Bright Futures 66,20.5,3,True,Science,https://books.toscrape.com/catalogue/sample-66.html
+Whispers in the Dark 67,58.69,4,False,Romance,https://books.toscrape.com/catalogue/sample-67.html
+Letters Home 68,58.81,5,False,Fiction,https://books.toscrape.com/catalogue/sample-68.html
+Letters Home 69,46.83,3,False,Romance,https://books.toscrape.com/catalogue/sample-69.html
+The Paper Garden 70,17.96,4,True,Fiction,https://books.toscrape.com/catalogue/sample-70.html
+The Long Road 71,21.12,5,True,Travel,https://books.toscrape.com/catalogue/sample-71.html
+Wild Horizons 72,21.15,4,True,Travel,https://books.toscrape.com/catalogue/sample-72.html
+A Quiet Mind 73,58.34,3,True,History,https://books.toscrape.com/catalogue/sample-73.html
+Frozen Light 74,26.56,1,False,Travel,https://books.toscrape.com/catalogue/sample-74.html
+Letters Home 75,39.03,5,True,Business,https://books.toscrape.com/catalogue/sample-75.html
+Whispers in the Dark 76,27.28,5,True,Science,https://books.toscrape.com/catalogue/sample-76.html
+City of Glass 77,29.26,4,True,History,https://books.toscrape.com/catalogue/sample-77.html
+The Silent Hour 78,36.0,5,True,Romance,https://books.toscrape.com/catalogue/sample-78.html
+Bright Futures 79,31.56,5,False,Business,https://books.toscrape.com/catalogue/sample-79.html
+Shadows of the Past 80,43.17,2,False,Science,https://books.toscrape.com/catalogue/sample-80.html
+Midnight Tides 81,43.34,3,True,Science,https://books.toscrape.com/catalogue/sample-81.html
+The Last Voyage 82,19.59,4,True,Mystery,https://books.toscrape.com/catalogue/sample-82.html
+Songs of the Sea 83,38.46,4,True,Travel,https://books.toscrape.com/catalogue/sample-83.html
+Midnight Tides 84,20.51,5,True,Poetry,https://books.toscrape.com/catalogue/sample-84.html
+Golden Hour 85,32.09,4,True,Mystery,https://books.toscrape.com/catalogue/sample-85.html
+A Quiet Mind 86,24.19,4,True,Nonfiction,https://books.toscrape.com/catalogue/sample-86.html
+Wild Horizons 87,43.64,3,True,Fiction,https://books.toscrape.com/catalogue/sample-87.html
+Echoes of Tomorrow 88,22.24,4,True,Nonfiction,https://books.toscrape.com/catalogue/sample-88.html
+Golden Hour 89,30.72,4,True,History,https://books.toscrape.com/catalogue/sample-89.html
+The Long Road 90,29.98,2,True,Nonfiction,https://books.toscrape.com/catalogue/sample-90.html
+Whispers in the Dark 91,20.94,5,True,Fantasy,https://books.toscrape.com/catalogue/sample-91.html
+Echoes of Tomorrow 92,37.87,5,True,Mystery,https://books.toscrape.com/catalogue/sample-92.html
+Golden Hour 93,43.38,5,True,Fantasy,https://books.toscrape.com/catalogue/sample-93.html
+Songs of the Sea 94,50.75,5,True,Science,https://books.toscrape.com/catalogue/sample-94.html
+Golden Hour 95,54.86,4,True,Travel,https://books.toscrape.com/catalogue/sample-95.html
+Wild Horizons 96,51.99,3,True,Fantasy,https://books.toscrape.com/catalogue/sample-96.html
+Wild Horizons 97,23.73,2,True,Travel,https://books.toscrape.com/catalogue/sample-97.html
+Shadows of the Past 98,25.99,4,True,Romance,https://books.toscrape.com/catalogue/sample-98.html
+The Forgotten Path 99,44.7,4,True,History,https://books.toscrape.com/catalogue/sample-99.html
+Shadows of the Past 100,37.13,4,True,History,https://books.toscrape.com/catalogue/sample-100.html
+The Forgotten Path 101,55.24,4,True,Business,https://books.toscrape.com/catalogue/sample-101.html
+The Forgotten Path 102,33.85,5,True,History,https://books.toscrape.com/catalogue/sample-102.html
+Whispers in the Dark 103,36.91,4,True,Romance,https://books.toscrape.com/catalogue/sample-103.html
+The Long Road 104,20.97,4,True,Poetry,https://books.toscrape.com/catalogue/sample-104.html
+The Forgotten Path 105,46.21,5,False,Business,https://books.toscrape.com/catalogue/sample-105.html
+Frozen Light 106,11.35,3,True,Fiction,https://books.toscrape.com/catalogue/sample-106.html
+A Quiet Mind 107,42.14,2,True,Fiction,https://books.toscrape.com/catalogue/sample-107.html
+The Paper Garden 108,28.96,3,True,History,https://books.toscrape.com/catalogue/sample-108.html
+The Paper Garden 109,47.6,5,True,Nonfiction,https://books.toscrape.com/catalogue/sample-109.html
+The Long Road 110,10.97,4,False,Poetry,https://books.toscrape.com/catalogue/sample-110.html
+Wild Horizons 111,42.51,5,True,Fiction,https://books.toscrape.com/catalogue/sample-111.html
+Wild Horizons 112,19.97,1,True,Mystery,https://books.toscrape.com/catalogue/sample-112.html
+The Long Road 113,43.47,4,True,Travel,https://books.toscrape.com/catalogue/sample-113.html
+Bright Futures 114,18.39,4,True,Nonfiction,https://books.toscrape.com/catalogue/sample-114.html
+Letters Home 115,58.24,2,True,Travel,https://books.toscrape.com/catalogue/sample-115.html
+The Glass Keeper 116,43.87,5,True,Romance,https://books.toscrape.com/catalogue/sample-116.html
+A Quiet Mind 117,39.6,5,True,Travel,https://books.toscrape.com/catalogue/sample-117.html
+Songs of the Sea 118,50.28,5,True,Fiction,https://books.toscrape.com/catalogue/sample-118.html
+Bright Futures 119,36.64,4,True,Poetry,https://books.toscrape.com/catalogue/sample-119.html
